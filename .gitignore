@@ -1,0 +1,11 @@
+# Archivos de variables de entorno y contraseñas
+.env
+
+# Archivos temporales del sistema operativo
+.DS_Store
+
+# Carpetas de dependencias pesadas
+node_modules/
+
+# Ejemplo de archivo de prueba local que no quiero subir
+segunda.html

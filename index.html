@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laura Beauty Studio | Tienda de Maquillaje On-line</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR PROMOCIONAL -->
+    <div class="top-bar">
+        <p class="top-bar__texto">🖤 Envío gratis por compras superiores a $100.000 COP | Pagos contraentrega y 100% Originales ✨</p>
+    </div>
+
+    <!-- CABECERA PRINCIPAL CON NAVEGACIÓN Y CARRITO -->
+    <header class="cabecera">
+        <div class="cabecera__top-row">
+            <div class="cabecera__brand">
+                <h1 class="cabecera__titulo">Laura Beauty Studio</h1>
+                <p class="cabecera__subtitulo">Tienda de Maquillaje On-line</p>
+            </div>
+
+            <!-- BÚSQUEDA Y BOTÓN DE CARRITO -->
+            <div class="cabecera__acciones">
+                <div class="buscador-box">
+                    <input type="text" id="input-busqueda" placeholder="Buscar producto..." class="buscador-box__input">
+                </div>
+                <button id="btn-carrito" class="btn-carrito" aria-label="Ver Carrito de Compras">
+                    <span class="btn-carrito__icono">🛍️</span>
+                    <span class="btn-carrito__texto">Carrito</span>
+                    <span id="cart-count" class="btn-carrito__badge">0</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- NAVEGACIÓN PRINCIPAL -->
+        <nav class="menu" aria-label="Navegación principal">
+            <ul class="menu__lista">
+                <li><a href="index.html" class="menu__enlace menu__enlace--activo">Inicio</a></li>
+                <li><a href="catalogo.html" class="menu__enlace">Catálogo</a></li>
+                <li><a href="lanzamientos.html" class="menu__enlace">Lanzamientos</a></li>
+                <li><a href="maquillaje.html" class="menu__enlace">Maquillaje</a></li>
+                <li><a href="skincare.html" class="menu__enlace">Skincare</a></li>
+                <li><a href="brochas.html" class="menu__enlace">Brochas</a></li>
+                <li><a href="esponjas.html" class="menu__enlace">Esponjas</a></li>
+                <li><a href="accesorios.html" class="menu__enlace">Accesorios</a></li>
+                <li><a href="capilar.html" class="menu__enlace">Capilar</a></li>
+                <li><a href="regalos.html" class="menu__enlace">Regalos</a></li>
+            </ul>
+        </nav>
+
+        <div class="cabecera__banner">
+            <img src="./assets/images/banner-principal.jpg" alt="Colección principal Laura Beauty Studio" class="cabecera__imagen">
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="principal">
+
+        <!-- SECCIÓN CATEGORÍAS -->
+        <section class="seccion categorias">
+            <h2 class="seccion__titulo">Elige una Categoría</h2>
+            <div class="categorias__contenedor">
+                <article class="categoria-item">
+                    <a href="maquillaje.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-maquillaje.jpg" alt="Maquillaje" class="categoria-item__img" loading="lazy">
+                        <h3 class="categoria-item__titulo">Maquillaje</h3>
+                    </a>
+                </article>
+                <article class="categoria-item">
+                    <a href="skincare.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-skincare.jpg" alt="Cuidado de la Piel" class="categoria-item__img" loading="lazy">
+                        <h3 class="categoria-item__titulo">Cuidado de la Piel</h3>
+                    </a>
+                </article>
+                <article class="categoria-item">
+                    <a href="brochas.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-brochas.jpg" alt="Brochas y Esponjas" class="categoria-item__img" loading="lazy">
+                        <h3 class="categoria-item__titulo">Brochas y Esponjas</h3>
+                    </a>
+                </article>
+                <article class="categoria-item">
+                    <a href="accesorios.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-accesorios.jpg" alt="Accesorios" class="categoria-item__img" loading="lazy">
+                        <h3 class="categoria-item__titulo">Accesorios</h3>
+                    </a>
+                </article>
+                <article class="categoria-item">
+                    <a href="capilar.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-capilar.jpg" alt="Capilar" class="categoria-item__img" loading="lazy">
+                        <h3 class="categoria-item__titulo">Capilar</h3>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN LANZAMIENTOS -->
+        <section class="seccion nuevos-trendy">
+            <p class="seccion__subtexto">¡NUEVA COLECCIÓN!</p>
+            <h2 class="seccion__titulo">¡Descubre lo Nuevo! ✨</h2>
+            
+            <div class="grid-cards">
+                <article class="card" data-nombre="Base Aura Trendy Ref.bpa2731" data-precio="30000">
+                    <img src="./assets/images/base-aura.jpg" alt="Base Aura Trendy" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Base Aura Trendy Ref.bpa2731</h3>
+                    <p class="card__precio">$30.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+
+                <article class="card" data-nombre="Kit X6 Forever Glossy Ref.kfg1716" data-precio="25000">
+                    <img src="./assets/images/gloss-forever.jpg" alt="Kit X6 Forever Glossy" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Kit X6 Forever Glossy Ref.kfg1716</h3>
+                    <p class="card__precio">$25.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+
+                <article class="card" data-nombre="Brillo Lip Oil Gacela Ref.blo1215" data-precio="3000">
+                    <img src="./assets/images/lip-oil.jpg" alt="Brillo Lip Oil Gacela" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Brillo Lip Oil Gacela Ref.blo1215</h3>
+                    <p class="card__precio">$3.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+
+                <article class="card" data-nombre="Delineador El Plumón Ref.dpn1611" data-precio="10000">
+                    <img src="./assets/images/delineador.jpg" alt="Delineador El Plumón" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Delineador El Plumón Ref.dpn1611</h3>
+                    <p class="card__precio">$10.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PROMOS Y DESTACADOS -->
+        <section class="seccion promos-tienda">
+            <h2 class="seccion__titulo">Destacados & Promociones</h2>
+            <div class="grid-cards">
+                <article class="card card--promo" data-nombre="Corrector Rosado Barbie Core" data-precio="15000">
+                    <img src="./assets/images/corrector-barbie.jpg" alt="Corrector Rosado Barbie Core" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Corrector Rosado Barbie Core</h3>
+                    <p class="card__texto">Ilumina tu mirada y dale un toque de frescura a tu maquillaje con este corrector rosado claro.</p>
+                    <p class="card__precio">$15.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+
+                <article class="card card--promo" data-nombre="Polvo Suelto Suave y Pequeño" data-precio="15000">
+                    <img src="./assets/images/polvo-suelto.jpg" alt="Polvo Suelto Suave y Pequeño" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Polvo Suelto Suave y Pequeño</h3>
+                    <p class="card__texto">El efecto filtro que tu maquillaje estaba esperando.</p>
+                    <p class="card__precio">$15.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+
+                <article class="card card--promo" data-nombre="Parches Acné Bob Esponja" data-precio="12000">
+                    <img src="./assets/images/parches-acne.jpg" alt="Parches Acné Bob Esponja" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Parches Acné Bob Esponja</h3>
+                    <p class="card__texto">Dale un cuidado práctico a tu piel con los parches para acné Happy Clean.</p>
+                    <p class="card__precio">$12.000 COP</p>
+                    <button class="card__boton btn-agregar">Agregar al Carrito</button>
+                </article>
+            </div>
+
+            <div class="banner-promo">
+                <img src="./assets/images/banner-pink-day.jpg" alt="Pink Day 20% OFF en toda la tienda" class="banner-promo__imagen" loading="lazy">
+            </div>
+        </section>
+
+        <!-- SECCIÓN PERFIL SOBRE MÍ -->
+        <section id="perfil" class="seccion perfil">
+            <h2 class="seccion__titulo">Sobre Mí</h2>
+            <div class="perfil-box">
+                <img src="./assets/images/foto-perfil.jpg" alt="Fotografía de Laura Sofía Tabares Ramírez" class="perfil-box__img" loading="lazy">
+                <div class="perfil-box__info">
+                    <h3 class="card__titulo">Laura Sofía Tabares Ramírez</h3>
+                    <p class="card__texto">
+                        Tengo 19 años y soy estudiante de 2.º semestre de Desarrollo de Software en la Universidad Tecnológica de Pereira (UTP). Actualmente trabajo en un call center y en mis tiempos libres me gusta ver películas y escuchar música.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NOTICIAS -->
+        <section id="noticias-inicio" class="seccion blog">
+            <h2 class="seccion__titulo">Noticias Recientes de Maquillaje</h2>
+            <p class="seccion__subtexto">Actualidad, tendencias y guías destacadas de la industria cosmética:</p>
+
+            <div class="grid-cards">
+                <article class="card">
+                    <img src="./assets/images/maquilladores.jpg" alt="Montoc en Colombiamoda" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Montoc: Maquilladores Oficiales de Colombiamoda</h3>
+                    <p class="card__texto">La marca colombiana desplegó más de 40 maquilladores profesionales bajo la tendencia «Piel viva y belleza sin filtros», reafirmando el talento y la innovación en Latinoamérica.</p>
+                    <a href="https://montoccosmetictools.com/blogs/montoc/montoc-cosmetics-tools-maquilladores-oficiales-de-colombiamoda-2026" target="_blank" rel="noopener noreferrer" class="card__boton">Leer Noticia Completa</a>
+                </article>
+
+                <article class="card">
+                    <img src="./assets/images/productos-maquillaje.jpg" alt="Pasos de maquillaje el orden correcto" class="card__img" loading="lazy">
+                    <h3 class="card__titulo">Pasos de Maquillaje: El Orden Correcto para Aplicar Cada Producto</h3>
+                    <p class="card__texto">Guía de aplicación sobre cómo evitar manchas y prolongar el acabado: limpieza, hidratación, protector solar, base, corrector y sellado con polvo traslúcido.</p>
+                    <a href="https://montoccosmetictools.com/blogs/montoc/pasos-de-maquillaje-orden-correcto" target="_blank" rel="noopener noreferrer" class="card__boton">Leer Noticia Completa</a>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="pie-pagina__columna">
+            <h3 class="pie-pagina__titulo">Contacto</h3>
+            <ul class="pie-pagina__lista">
+                <li>Desarrolladora: Laura Sofía Tabares Ramírez</li>
+                <li>Correo: laura.tabares@utp.edu.co</li>
+                <li>Teléfono: 3126578401</li>
+                <li>Programa: Tecnología en Desarrollo de Software (2.º Semestre)</li>
+                <li>Universidad: Universidad Tecnológica de Pereira (UTP)</li>
+            </ul>
+        </div>
+
+        <div class="pie-pagina__columna">
+            <h3 class="pie-pagina__titulo">Marcas de Maquillaje Aliadas</h3>
+            <ul class="pie-pagina__lista">
+                <li><a href="https://montoccosmetictools.com/" target="_blank" class="pie-pagina__enlace">Montoc Cosmetic Tools</a></li>
+                <li><a href="https://www.maquillajetrendyshop.com/" target="_blank" class="pie-pagina__enlace">Trendy Shop Colombia</a></li>
+                <li><a href="http://ateneaprofesional.com/" target="_blank" class="pie-pagina__enlace">Atenea Profesional</a></li>
+                <li><a href="https://anikmakeup.com/" target="_blank" class="pie-pagina__enlace">Ani-K Makeup Official</a></li>
+                <li><a href="https://opalomakeup.com/" target="_blank" class="pie-pagina__enlace">Ópalo Beauty Store</a></li>
+                <li><a href="https://www.rarebeauty.com/" target="_blank" class="pie-pagina__enlace">Rare Beauty by Selena Gomez</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- MODAL DESPLEGABLE DEL CARRITO (CART DRAWER) -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal__overlay" id="cart-overlay"></div>
+        <div class="cart-modal__content">
+            <div class="cart-modal__header">
+                <h3 class="cart-modal__titulo">Tu Carrito de Compras 🛍️</h3>
+                <button id="cart-close" class="cart-modal__cerrar">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-modal__items">
+                <p class="cart-vacio">Tu carrito está vacío actualmente 💔</p>
+            </div>
+            <div class="cart-modal__footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cart-total">$0 COP</span>
+                </div>
+                <button id="btn-checkout" class="cart-modal__btn-checkout">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT JS INTERACTIVO -->
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
